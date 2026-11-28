@@ -1,0 +1,38 @@
+{
+  "candidate_count": 695,
+  "candidate_both_pass": 283,
+  "assay_costs": {
+    "dd2": 1,
+    "hepg2": 1
+  },
+  "budgets": [
+    0,
+    100,
+    200,
+    400,
+    600,
+    800,
+    1000,
+    1200,
+    1390
+  ],
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "config": {
+    "width": 64,
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.1,
+    "epochs": 7,
+    "batch_size": 64
+  },
+  "baseline_settings": {
+    "rf": 1,
+    "logistic": 0.1
+  }
+}

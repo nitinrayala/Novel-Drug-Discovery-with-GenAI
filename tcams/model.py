@@ -74,7 +74,7 @@ class Member:
             return torch.softmax(self.network(xt), dim=1).numpy()
 
 
-def fit_member(x, labels, observed, config, seed, validation=None):
+def fit_member(x, labels, observed, config, seed, validation=None, *, device="cpu"):
     torch.set_num_threads(2)
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
@@ -84,14 +84,15 @@ def fit_member(x, labels, observed, config, seed, validation=None):
     # Completely unobserved records cannot alter preprocessing or minibatches.
     x, labels, observed = np.asarray(x)[active], np.asarray(labels)[active], np.asarray(observed)[active]
     mean, std = float(x[:, -1].mean()), max(float(x[:, -1].std()), 1e-6)
-    xt = torch.from_numpy(normalized_x(x, mean, std))
-    yt, mt = torch.as_tensor(labels), torch.as_tensor(observed, dtype=torch.bool)
-    net = JointNetwork(config)
+    xt = torch.from_numpy(normalized_x(x, mean, std)).to(device)
+    yt = torch.as_tensor(labels, device=device)
+    mt = torch.as_tensor(observed, dtype=torch.bool, device=device)
+    net = JointNetwork(config).to(device)
     optimizer = torch.optim.AdamW(net.parameters(), lr=config.lr, weight_decay=config.weight_decay)
     if validation is not None:
         vx, vy = validation
-        vxt = torch.from_numpy(normalized_x(vx, mean, std))
-        vyt = torch.as_tensor(vy[:, 0] * 2 + vy[:, 1], dtype=torch.long)
+        vxt = torch.from_numpy(normalized_x(vx, mean, std)).to(device)
+        vyt = torch.as_tensor(vy[:, 0] * 2 + vy[:, 1], dtype=torch.long, device=device)
     best_loss, best_state, best_epoch, stale = float("inf"), None, config.epochs, 0
     history = []
     for epoch in range(1, config.epochs + 1):
@@ -99,7 +100,7 @@ def fit_member(x, labels, observed, config, seed, validation=None):
         order = rng.permutation(len(x))
         accumulated = 0.
         for start in range(0, len(x), config.batch_size):
-            idx = order[start:start+config.batch_size]
+            idx = torch.as_tensor(order[start:start+config.batch_size], device=device)
             optimizer.zero_grad(set_to_none=True)
             loss = partial_nll(net(xt[idx]), yt[idx], mt[idx])
             if not torch.isfinite(loss):
@@ -124,7 +125,7 @@ def fit_member(x, labels, observed, config, seed, validation=None):
             break
     if best_state is not None:
         net.load_state_dict(best_state)
-    return Member(config, net, mean, std, best_epoch), history
+    return Member(config, net.cpu(), mean, std, best_epoch), history
 
 
 def temperature_scale(probabilities, temperature):

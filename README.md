@@ -55,6 +55,21 @@ Cached training configurations and completed final runs can resume after an
 interruption. Changing the frozen protocol or dataset invalidates evaluation.
 Training never uses candidate labels for epoch or hyperparameter selection.
 
+## Full-data CUDA fit
+
+With CUDA-enabled PyTorch and the processed tables available, run
+`python -m tcams.fit_full`. The command fits five joint ensembles on CUDA and
+fits the scikit-learn random forest and logistic baselines on CPU. It writes to
+`artifacts/full_dataset/`. It uses all unique compounds with at least one
+observed follow-up assay, including compounds below the replay potency cutoff.
+Missing 3D7 potency is median-imputed during fitting. CSV inference still
+requires finite 3D7 potency.
+
+Use `--manifest artifacts/full_dataset/model_manifest.json` with
+`tcams.predict` to select the full-data neural models. Their probabilities are
+uncalibrated. The earlier held-out candidates are included in this fit, so use
+separately trained models for replay and independent evaluation.
+
 ## Code map
 
 - `tcams/data.py`: download, chemistry rules, duplicate audit, fingerprints, splits.
