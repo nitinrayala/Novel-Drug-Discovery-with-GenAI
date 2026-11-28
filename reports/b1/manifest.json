@@ -1,0 +1,12 @@
+{
+  "rows": 2778,
+  "scaffolds": 1596,
+  "folds": 5,
+  "bootstrap_repeats": 2000,
+  "partitions": [
+    "development",
+    "replay_calibration",
+    "replay_train"
+  ],
+  "candidate_labels_read": false
+}

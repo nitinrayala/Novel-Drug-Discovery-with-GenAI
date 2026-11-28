@@ -1,0 +1,12 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "policy": "full",
+  "model": "neural",
+  "verified_against_frozen_trajectories": true
+}

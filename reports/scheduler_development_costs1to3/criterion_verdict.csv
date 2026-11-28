@@ -1,0 +1,11 @@
+policy,model,budgets_counted,meets_criterion
+complete_only,neural,2,False
+compound_only_0,neural,1,False
+compound_only_10,neural,0,False
+full,logistic,1,False
+full,neural,4,False
+full,rf,0,False
+full_dd2_first,neural,4,False
+full_hepg2_first,neural,0,False
+full_no_explore,neural,6,True
+full_no_retrain,neural,0,False

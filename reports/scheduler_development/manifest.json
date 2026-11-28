@@ -1,0 +1,174 @@
+{
+  "pool": "development",
+  "costs": {
+    "dd2": 1,
+    "hepg2": 1
+  },
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "budgets": [
+    100,
+    200,
+    400,
+    600,
+    800,
+    1000,
+    1200,
+    1390
+  ],
+  "thresholds": {
+    "dd2": 80.0,
+    "hepg2": 20.0,
+    "potency": 6.3
+  },
+  "subset": "all",
+  "batch": 32,
+  "start_costs": {
+    "11": 598,
+    "23": 598,
+    "37": 606,
+    "53": 590,
+    "71": 588
+  },
+  "pool_size": 1389,
+  "runs": [
+    [
+      {
+        "name": "full",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "full",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "rf"
+    ],
+    [
+      {
+        "name": "full",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "logistic"
+    ],
+    [
+      {
+        "name": "full_no_explore",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.0,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "full_no_retrain",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": false,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "full_dd2_first",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "dd2",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "full_hepg2_first",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "hepg2",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "complete_only",
+        "mode": "adaptive",
+        "learn": "complete_only",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "compound_only_10",
+        "mode": "compound_only",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "compound_only_0",
+        "mode": "compound_only",
+        "learn": "partial",
+        "exploration": 0.0,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "uncertainty_ucb",
+        "mode": "compound_only",
+        "learn": "partial",
+        "exploration": 0.0,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 1.0
+      },
+      "neural"
+    ]
+  ],
+  "evidence": "development pool is optimistic and is not evidence"
+}

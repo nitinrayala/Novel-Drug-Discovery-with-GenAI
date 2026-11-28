@@ -13,8 +13,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from .data import load, sha256, write_json
+from .data import load, write_json
 from .experiment import SEEDS, indexes, labels, scaffold_subset, train_ensemble
+from .integrity import matches_recorded_hash
 from .model import Config, IndependentBaseline
 from .replay import ASSAYS, AssayReplay, Candidate, run_fixed_route
 
@@ -53,7 +54,7 @@ def starting_predictions(table, x, y, config, baselines, seed, test):
 
 def benchmark(root: Path):
     audit = json.loads((root / "reports/data_audit.json").read_text())
-    if sha256(root / "data/processed/eligible_compounds.csv") != audit["eligible_sha256"]:
+    if not matches_recorded_hash(root / "data/processed/eligible_compounds.csv", audit["eligible_sha256"]):
         raise ValueError("Eligible table differs from the verified split")
     development = json.loads((root / "reports/development_summary.json").read_text())
     config, baselines = Config(**development["config"]), development["baseline_settings"]

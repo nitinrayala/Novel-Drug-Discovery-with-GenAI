@@ -1,0 +1,166 @@
+seed,policy,model,bucket,assays,hits_gained,hits_per_assay,seen_scaffold_share
+11,complete_only,neural,early (batches 0-4),160,51,0.31875,0.5375
+11,complete_only,neural,middle (5-14),320,107,0.334375,0.6375
+11,complete_only,neural,late (15+),588,125,0.21258503401360543,0.6267045454545455
+11,compound_only_0,neural,early (batches 0-4),160,60,0.375,0.1
+11,compound_only_0,neural,middle (5-14),320,101,0.315625,0.4
+11,compound_only_0,neural,late (15+),910,122,0.13406593406593406,0.40178571428571425
+11,compound_only_10,neural,early (batches 0-4),160,52,0.325,0.175
+11,compound_only_10,neural,middle (5-14),320,106,0.33125,0.38125
+11,compound_only_10,neural,late (15+),910,125,0.13736263736263737,0.4239532019704434
+11,full,logistic,early (batches 0-4),160,52,0.325,0.5
+11,full,logistic,middle (5-14),320,110,0.34375,0.675
+11,full,logistic,late (15+),581,121,0.2082616179001721,0.5981005942275042
+11,full,neural,early (batches 0-4),160,52,0.325,0.4875
+11,full,neural,middle (5-14),320,118,0.36875,0.64375
+11,full,neural,late (15+),582,113,0.19415807560137457,0.6151315789473685
+11,full,rf,early (batches 0-4),160,48,0.3,0.55625
+11,full,rf,middle (5-14),320,114,0.35625,0.60625
+11,full,rf,late (15+),587,121,0.2061328790459966,0.5856758373205742
+11,full_dd2_first,neural,early (batches 0-4),160,56,0.35,0.54375
+11,full_dd2_first,neural,middle (5-14),320,96,0.3,0.659375
+11,full_dd2_first,neural,late (15+),713,131,0.18373071528751753,0.6717995169082126
+11,full_hepg2_first,neural,early (batches 0-4),160,49,0.30625,0.55625
+11,full_hepg2_first,neural,middle (5-14),320,115,0.359375,0.609375
+11,full_hepg2_first,neural,late (15+),606,119,0.19636963696369636,0.6124999999999999
+11,full_no_explore,neural,early (batches 0-4),160,53,0.33125,0.4875
+11,full_no_explore,neural,middle (5-14),320,113,0.353125,0.65
+11,full_no_explore,neural,late (15+),609,117,0.1921182266009852,0.6078125
+11,full_no_retrain,neural,early (batches 0-4),160,49,0.30625,0.50625
+11,full_no_retrain,neural,middle (5-14),320,103,0.321875,0.634375
+11,full_no_retrain,neural,late (15+),604,131,0.21688741721854304,0.6285244360902256
+11,uncertainty_ucb,neural,early (batches 0-4),160,57,0.35625,0.2875
+11,uncertainty_ucb,neural,middle (5-14),320,103,0.321875,0.3875
+11,uncertainty_ucb,neural,late (15+),910,123,0.13516483516483516,0.40178571428571425
+23,complete_only,neural,early (batches 0-4),160,51,0.31875,0.55
+23,complete_only,neural,middle (5-14),320,104,0.325,0.60625
+23,complete_only,neural,late (15+),579,128,0.22107081174438686,0.6154605263157894
+23,compound_only_0,neural,early (batches 0-4),160,58,0.3625,0.25
+23,compound_only_0,neural,middle (5-14),320,96,0.3,0.30625
+23,compound_only_0,neural,late (15+),910,129,0.14175824175824175,0.3790024630541872
+23,compound_only_10,neural,early (batches 0-4),160,56,0.35,0.4
+23,compound_only_10,neural,middle (5-14),320,92,0.2875,0.275
+23,compound_only_10,neural,late (15+),910,135,0.14835164835164835,0.39963054187192115
+23,full,logistic,early (batches 0-4),160,52,0.325,0.48125
+23,full,logistic,middle (5-14),320,116,0.3625,0.59375
+23,full,logistic,late (15+),571,115,0.20140105078809106,0.6153846153846153
+23,full,neural,early (batches 0-4),160,55,0.34375,0.58125
+23,full,neural,middle (5-14),320,106,0.33125,0.565625
+23,full,neural,late (15+),577,122,0.21143847487001732,0.6103070175438596
+23,full,rf,early (batches 0-4),160,47,0.29375,0.55
+23,full,rf,middle (5-14),320,117,0.365625,0.640625
+23,full,rf,late (15+),580,119,0.20517241379310344,0.6052083333333333
+23,full_dd2_first,neural,early (batches 0-4),160,54,0.3375,0.525
+23,full_dd2_first,neural,middle (5-14),320,103,0.321875,0.609375
+23,full_dd2_first,neural,late (15+),713,126,0.1767180925666199,0.6819775596072931
+23,full_hepg2_first,neural,early (batches 0-4),160,53,0.33125,0.58125
+23,full_hepg2_first,neural,middle (5-14),320,114,0.35625,0.59375
+23,full_hepg2_first,neural,late (15+),606,116,0.19141914191419143,0.6163254310344828
+23,full_no_explore,neural,early (batches 0-4),160,54,0.3375,0.6
+23,full_no_explore,neural,middle (5-14),320,118,0.36875,0.56875
+23,full_no_explore,neural,late (15+),586,111,0.189419795221843,0.55625
+23,full_no_retrain,neural,early (batches 0-4),160,51,0.31875,0.53125
+23,full_no_retrain,neural,middle (5-14),320,102,0.31875,0.60625
+23,full_no_retrain,neural,late (15+),606,130,0.2145214521452145,0.6536458333333333
+23,uncertainty_ucb,neural,early (batches 0-4),160,61,0.38125,0.4
+23,uncertainty_ucb,neural,middle (5-14),320,90,0.28125,0.23125
+23,uncertainty_ucb,neural,late (15+),910,132,0.14505494505494507,0.40486453201970446
+37,complete_only,neural,early (batches 0-4),160,48,0.3,0.38125
+37,complete_only,neural,middle (5-14),320,103,0.321875,0.575
+37,complete_only,neural,late (15+),579,132,0.22797927461139897,0.6737584889643463
+37,compound_only_0,neural,early (batches 0-4),160,52,0.325,0.075
+37,compound_only_0,neural,middle (5-14),320,83,0.259375,0.20625
+37,compound_only_0,neural,late (15+),910,148,0.16263736263736264,0.46582512315270935
+37,compound_only_10,neural,early (batches 0-4),160,52,0.325,0.0875
+37,compound_only_10,neural,middle (5-14),320,84,0.2625,0.28125
+37,compound_only_10,neural,late (15+),910,147,0.16153846153846155,0.49353448275862066
+37,full,logistic,early (batches 0-4),160,46,0.2875,0.4
+37,full,logistic,middle (5-14),320,107,0.334375,0.63125
+37,full,logistic,late (15+),574,130,0.2264808362369338,0.6413194444444444
+37,full,neural,early (batches 0-4),160,46,0.2875,0.40625
+37,full,neural,middle (5-14),320,112,0.35,0.59375
+37,full,neural,late (15+),579,125,0.2158894645941278,0.6469298245614035
+37,full,rf,early (batches 0-4),160,42,0.2625,0.4375
+37,full,rf,middle (5-14),320,109,0.340625,0.609375
+37,full,rf,late (15+),578,132,0.22837370242214533,0.6430921052631579
+37,full_dd2_first,neural,early (batches 0-4),160,49,0.30625,0.44375
+37,full_dd2_first,neural,middle (5-14),320,100,0.3125,0.646875
+37,full_dd2_first,neural,late (15+),713,134,0.1879382889200561,0.6995471014492753
+37,full_hepg2_first,neural,early (batches 0-4),160,46,0.2875,0.40625
+37,full_hepg2_first,neural,middle (5-14),320,109,0.340625,0.625
+37,full_hepg2_first,neural,late (15+),606,128,0.21122112211221122,0.6676185344827587
+37,full_no_explore,neural,early (batches 0-4),160,49,0.30625,0.4
+37,full_no_explore,neural,middle (5-14),320,102,0.31875,0.58125
+37,full_no_explore,neural,late (15+),592,132,0.22297297297297297,0.631578947368421
+37,full_no_retrain,neural,early (batches 0-4),160,47,0.29375,0.3875
+37,full_no_retrain,neural,middle (5-14),320,89,0.278125,0.51875
+37,full_no_retrain,neural,late (15+),606,147,0.24257425742574257,0.7302884615384615
+37,uncertainty_ucb,neural,early (batches 0-4),160,53,0.33125,0.05
+37,uncertainty_ucb,neural,middle (5-14),320,83,0.259375,0.25625
+37,uncertainty_ucb,neural,late (15+),910,147,0.16153846153846155,0.46798029556650245
+53,complete_only,neural,early (batches 0-4),160,47,0.29375,0.5
+53,complete_only,neural,middle (5-14),320,106,0.33125,0.653125
+53,complete_only,neural,late (15+),578,130,0.22491349480968859,0.6173245614035088
+53,compound_only_0,neural,early (batches 0-4),160,55,0.34375,0.2375
+53,compound_only_0,neural,middle (5-14),320,94,0.29375,0.31875
+53,compound_only_0,neural,late (15+),910,134,0.14725274725274726,0.4088669950738916
+53,compound_only_10,neural,early (batches 0-4),160,53,0.33125,0.2125
+53,compound_only_10,neural,middle (5-14),320,100,0.3125,0.3125
+53,compound_only_10,neural,late (15+),910,130,0.14285714285714285,0.45997536945812806
+53,full,logistic,early (batches 0-4),160,49,0.30625,0.5125
+53,full,logistic,middle (5-14),320,109,0.340625,0.621875
+53,full,logistic,late (15+),567,125,0.2204585537918871,0.6080917874396135
+53,full,neural,early (batches 0-4),160,48,0.3,0.46875
+53,full,neural,middle (5-14),320,112,0.35,0.646875
+53,full,neural,late (15+),588,123,0.20918367346938777,0.6025219298245613
+53,full,rf,early (batches 0-4),160,41,0.25625,0.5375
+53,full,rf,middle (5-14),320,119,0.371875,0.640625
+53,full,rf,late (15+),587,123,0.20954003407155025,0.6019736842105263
+53,full_dd2_first,neural,early (batches 0-4),160,57,0.35625,0.4875
+53,full_dd2_first,neural,middle (5-14),320,100,0.3125,0.65625
+53,full_dd2_first,neural,late (15+),713,126,0.1767180925666199,0.686559364548495
+53,full_hepg2_first,neural,early (batches 0-4),160,48,0.3,0.49375
+53,full_hepg2_first,neural,middle (5-14),320,115,0.359375,0.625
+53,full_hepg2_first,neural,late (15+),606,120,0.19801980198019803,0.6384943181818181
+53,full_no_explore,neural,early (batches 0-4),160,48,0.3,0.425
+53,full_no_explore,neural,middle (5-14),320,115,0.359375,0.65
+53,full_no_explore,neural,late (15+),584,120,0.2054794520547945,0.5805921052631579
+53,full_no_retrain,neural,early (batches 0-4),160,48,0.3,0.44375
+53,full_no_retrain,neural,middle (5-14),320,104,0.325,0.6
+53,full_no_retrain,neural,late (15+),608,131,0.21546052631578946,0.6763469827586207
+53,uncertainty_ucb,neural,early (batches 0-4),160,54,0.3375,0.2
+53,uncertainty_ucb,neural,middle (5-14),320,97,0.303125,0.34375
+53,uncertainty_ucb,neural,late (15+),910,132,0.14505494505494507,0.4227216748768473
+71,complete_only,neural,early (batches 0-4),160,51,0.31875,0.45625
+71,complete_only,neural,middle (5-14),320,113,0.353125,0.590625
+71,complete_only,neural,late (15+),576,119,0.2065972222222222,0.6216538112522686
+71,compound_only_0,neural,early (batches 0-4),160,56,0.35,0.1125
+71,compound_only_0,neural,middle (5-14),320,101,0.315625,0.38125
+71,compound_only_0,neural,late (15+),910,126,0.13846153846153847,0.4233374384236453
+71,compound_only_10,neural,early (batches 0-4),160,57,0.35625,0.2875
+71,compound_only_10,neural,middle (5-14),320,95,0.296875,0.35
+71,compound_only_10,neural,late (15+),910,131,0.14395604395604394,0.40548029556650245
+71,full,logistic,early (batches 0-4),160,54,0.3375,0.575
+71,full,logistic,middle (5-14),320,107,0.334375,0.6
+71,full,logistic,late (15+),577,122,0.21143847487001732,0.6151315789473685
+71,full,neural,early (batches 0-4),160,52,0.325,0.5125
+71,full,neural,middle (5-14),320,116,0.3625,0.578125
+71,full,neural,late (15+),579,115,0.19861830742659758,0.6266447368421053
+71,full,rf,early (batches 0-4),160,51,0.31875,0.44375
+71,full,rf,middle (5-14),320,114,0.35625,0.65
+71,full,rf,late (15+),581,118,0.20309810671256454,0.600328947368421
+71,full_dd2_first,neural,early (batches 0-4),160,49,0.30625,0.43125
+71,full_dd2_first,neural,middle (5-14),320,109,0.340625,0.671875
+71,full_dd2_first,neural,late (15+),713,125,0.1753155680224404,0.6739130434782609
+71,full_hepg2_first,neural,early (batches 0-4),160,55,0.34375,0.5125
+71,full_hepg2_first,neural,middle (5-14),320,113,0.353125,0.596875
+71,full_hepg2_first,neural,late (15+),606,115,0.18976897689768976,0.6339285714285714
+71,full_no_explore,neural,early (batches 0-4),160,56,0.35,0.53125
+71,full_no_explore,neural,middle (5-14),320,112,0.35,0.584375
+71,full_no_explore,neural,late (15+),588,115,0.195578231292517,0.5959429824561403
+71,full_no_retrain,neural,early (batches 0-4),160,53,0.33125,0.43125
+71,full_no_retrain,neural,middle (5-14),320,104,0.325,0.628125
+71,full_no_retrain,neural,late (15+),606,126,0.2079207920792079,0.6565624999999999
+71,uncertainty_ucb,neural,early (batches 0-4),160,55,0.34375,0.125
+71,uncertainty_ucb,neural,middle (5-14),320,101,0.315625,0.30625
+71,uncertainty_ucb,neural,late (15+),910,127,0.13956043956043956,0.43257389162561577

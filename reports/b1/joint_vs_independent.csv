@@ -1,0 +1,11 @@
+question,baseline,quantity,estimate,lo,hi,excludes_zero
+joint vs independent,rf,joint log loss: neural - rf,0.02715231153952922,0.009871904024497738,0.044477647394646,True
+joint vs independent,rf,joint Brier: neural - rf,0.011416197306264923,0.002279990858418539,0.02080038549869029,True
+joint vs independent,rf,both-pass AUC: neural - rf,-0.007344599758072556,-0.020731108377039897,0.005920634988273199,False
+dependence given structure,rf,residual correlation (rf models),-0.017442714687901602,-0.06051037800408643,0.027619795599700292,False
+dependence given structure,rf,observed minus product both-pass rate (rf),-0.005149253437385981,-0.02409308166054746,0.014171340328541468,False
+joint vs independent,logistic,joint log loss: neural - logistic,0.0007672251427479932,-0.011577992206535832,0.012349838015982072,False
+joint vs independent,logistic,joint Brier: neural - logistic,-0.0032244738071064132,-0.009487000517678292,0.002743596293666515,False
+joint vs independent,logistic,both-pass AUC: neural - logistic,0.005418782761016372,-0.0027094871363658097,0.013341719208844739,False
+dependence given structure,logistic,residual correlation (logistic models),-0.007709896773555644,-0.05165822873519906,0.03890241453686753,False
+dependence given structure,logistic,observed minus product both-pass rate (logistic),0.013756594644451448,-0.005787158366055143,0.03478292987103249,False

@@ -11,6 +11,7 @@ import pandas as pd
 
 from .data import sha256, write_json
 from .experiment import SEEDS, scaffold_subset
+from .integrity import matches_recorded_hash
 
 Assay = Literal["dd2", "hepg2"]
 ASSAYS: tuple[Assay, Assay] = ("dd2", "hepg2")
@@ -91,7 +92,7 @@ def benchmark(root: Path):
     source = root / "data/processed/eligible_compounds.csv"
     audit = json.loads((root / "reports/data_audit.json").read_text())
     source_hash = sha256(source)
-    if source_hash != audit["eligible_sha256"]:
+    if not matches_recorded_hash(source, audit["eligible_sha256"]):
         raise ValueError("Eligible table differs from the verified split")
     table = pd.read_csv(source)
     if not table.compound_id.is_unique or table.groupby("scaffold").partition.nunique().max() != 1:

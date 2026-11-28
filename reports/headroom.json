@@ -1,0 +1,452 @@
+{
+  "eligible_sha256": "190a45457dc16cc38f18522a2348745b44973efbb4850da325b4b9ca06dde193",
+  "design": {
+    "rows": 2778,
+    "scenarios": {
+      "dd2_1_hepg2_1": {
+        "costs": {
+          "compounds": 2778,
+          "confirmed": 941,
+          "dd2_pass": 1866,
+          "hepg2_pass": 1366,
+          "cost_dd2": 1.0,
+          "cost_hepg2": 1.0,
+          "buy_both_always": 5556.0,
+          "dd2_first": 4644.0,
+          "hepg2_first": 4144.0,
+          "oracle_order": 3719.0
+        },
+        "dependence": {
+          "table": {
+            "dd2_pass_hepg2_pass": 941,
+            "dd2_pass_hepg2_fail": 925,
+            "dd2_fail_hepg2_pass": 425,
+            "dd2_fail_hepg2_fail": 487
+          },
+          "p_hepg2_given_dd2_pass": 0.5042872454448017,
+          "p_hepg2_given_dd2_fail": 0.46600877192982454,
+          "p_hepg2_marginal": 0.4917206623470122,
+          "odds_ratio": 1.1657030206677266,
+          "odds_ratio_ci95": [
+            0.9947131099359362,
+            1.3660858782502414
+          ],
+          "haldane_corrected": false
+        },
+        "best_fixed_route": "hepg2_first",
+        "best_fixed_cost": 4144.0,
+        "order_headroom": 0.10255791505791506,
+        "order_headroom_assays": 425.0,
+        "cost_per_hit_best_fixed": 4.403825717321998,
+        "cost_per_hit_oracle_order": 3.952178533475027,
+        "cost_per_hit_perfect_ranking": 2.0,
+        "ranking_headroom": 2.201912858660999
+      },
+      "dd2_1_hepg2_3": {
+        "costs": {
+          "compounds": 2778,
+          "confirmed": 941,
+          "dd2_pass": 1866,
+          "hepg2_pass": 1366,
+          "cost_dd2": 1.0,
+          "cost_hepg2": 3.0,
+          "buy_both_always": 11112.0,
+          "dd2_first": 8376.0,
+          "hepg2_first": 9700.0,
+          "oracle_order": 7451.0
+        },
+        "dependence": {
+          "table": {
+            "dd2_pass_hepg2_pass": 941,
+            "dd2_pass_hepg2_fail": 925,
+            "dd2_fail_hepg2_pass": 425,
+            "dd2_fail_hepg2_fail": 487
+          },
+          "p_hepg2_given_dd2_pass": 0.5042872454448017,
+          "p_hepg2_given_dd2_fail": 0.46600877192982454,
+          "p_hepg2_marginal": 0.4917206623470122,
+          "odds_ratio": 1.1657030206677266,
+          "odds_ratio_ci95": [
+            0.9947131099359362,
+            1.3660858782502414
+          ],
+          "haldane_corrected": false
+        },
+        "best_fixed_route": "dd2_first",
+        "best_fixed_cost": 8376.0,
+        "order_headroom": 0.11043457497612226,
+        "order_headroom_assays": 925.0,
+        "cost_per_hit_best_fixed": 8.901168969181722,
+        "cost_per_hit_oracle_order": 7.91817215727949,
+        "cost_per_hit_perfect_ranking": 4.0,
+        "ranking_headroom": 2.2252922422954304
+      },
+      "dd2_3_hepg2_1": {
+        "costs": {
+          "compounds": 2778,
+          "confirmed": 941,
+          "dd2_pass": 1866,
+          "hepg2_pass": 1366,
+          "cost_dd2": 3.0,
+          "cost_hepg2": 1.0,
+          "buy_both_always": 11112.0,
+          "dd2_first": 10200.0,
+          "hepg2_first": 6876.0,
+          "oracle_order": 6451.0
+        },
+        "dependence": {
+          "table": {
+            "dd2_pass_hepg2_pass": 941,
+            "dd2_pass_hepg2_fail": 925,
+            "dd2_fail_hepg2_pass": 425,
+            "dd2_fail_hepg2_fail": 487
+          },
+          "p_hepg2_given_dd2_pass": 0.5042872454448017,
+          "p_hepg2_given_dd2_fail": 0.46600877192982454,
+          "p_hepg2_marginal": 0.4917206623470122,
+          "odds_ratio": 1.1657030206677266,
+          "odds_ratio_ci95": [
+            0.9947131099359362,
+            1.3660858782502414
+          ],
+          "haldane_corrected": false
+        },
+        "best_fixed_route": "hepg2_first",
+        "best_fixed_cost": 6876.0,
+        "order_headroom": 0.06180919139034322,
+        "order_headroom_assays": 425.0,
+        "cost_per_hit_best_fixed": 7.30712008501594,
+        "cost_per_hit_oracle_order": 6.8554729011689695,
+        "cost_per_hit_perfect_ranking": 4.0,
+        "ranking_headroom": 1.826780021253985
+      }
+    },
+    "potency_enrichment": {
+      "base_rate": 0.3387329013678906,
+      "levels": [
+        {
+          "fraction": 0.1,
+          "selected": 278,
+          "hits": 43,
+          "precision": 0.15467625899280577,
+          "enrichment": 0.4566319314367847
+        },
+        {
+          "fraction": 0.25,
+          "selected": 695,
+          "hits": 203,
+          "precision": 0.2920863309352518,
+          "enrichment": 0.862290996108533
+        },
+        {
+          "fraction": 0.5,
+          "selected": 1389,
+          "hits": 436,
+          "precision": 0.31389488840892726,
+          "enrichment": 0.9266737513283739
+        }
+      ]
+    },
+    "partitions": [
+      "development",
+      "replay_calibration",
+      "replay_train"
+    ]
+  },
+  "candidate": {
+    "rows": 695,
+    "scenarios": {
+      "dd2_1_hepg2_1": {
+        "costs": {
+          "compounds": 695,
+          "confirmed": 283,
+          "dd2_pass": 498,
+          "hepg2_pass": 391,
+          "cost_dd2": 1.0,
+          "cost_hepg2": 1.0,
+          "buy_both_always": 1390.0,
+          "dd2_first": 1193.0,
+          "hepg2_first": 1086.0,
+          "oracle_order": 978.0
+        },
+        "dependence": {
+          "table": {
+            "dd2_pass_hepg2_pass": 283,
+            "dd2_pass_hepg2_fail": 215,
+            "dd2_fail_hepg2_pass": 108,
+            "dd2_fail_hepg2_fail": 89
+          },
+          "p_hepg2_given_dd2_pass": 0.5682730923694779,
+          "p_hepg2_given_dd2_fail": 0.5482233502538071,
+          "p_hepg2_marginal": 0.5625899280575539,
+          "odds_ratio": 1.0847114556416881,
+          "odds_ratio_ci95": [
+            0.7783266995266367,
+            1.5117031738932956
+          ],
+          "haldane_corrected": false
+        },
+        "best_fixed_route": "hepg2_first",
+        "best_fixed_cost": 1086.0,
+        "order_headroom": 0.09944751381215469,
+        "order_headroom_assays": 108.0,
+        "cost_per_hit_best_fixed": 3.8374558303886928,
+        "cost_per_hit_oracle_order": 3.4558303886925796,
+        "cost_per_hit_perfect_ranking": 2.0,
+        "ranking_headroom": 1.9187279151943464
+      },
+      "dd2_1_hepg2_3": {
+        "costs": {
+          "compounds": 695,
+          "confirmed": 283,
+          "dd2_pass": 498,
+          "hepg2_pass": 391,
+          "cost_dd2": 1.0,
+          "cost_hepg2": 3.0,
+          "buy_both_always": 2780.0,
+          "dd2_first": 2189.0,
+          "hepg2_first": 2476.0,
+          "oracle_order": 1974.0
+        },
+        "dependence": {
+          "table": {
+            "dd2_pass_hepg2_pass": 283,
+            "dd2_pass_hepg2_fail": 215,
+            "dd2_fail_hepg2_pass": 108,
+            "dd2_fail_hepg2_fail": 89
+          },
+          "p_hepg2_given_dd2_pass": 0.5682730923694779,
+          "p_hepg2_given_dd2_fail": 0.5482233502538071,
+          "p_hepg2_marginal": 0.5625899280575539,
+          "odds_ratio": 1.0847114556416881,
+          "odds_ratio_ci95": [
+            0.7783266995266367,
+            1.5117031738932956
+          ],
+          "haldane_corrected": false
+        },
+        "best_fixed_route": "dd2_first",
+        "best_fixed_cost": 2189.0,
+        "order_headroom": 0.09821836455002284,
+        "order_headroom_assays": 215.0,
+        "cost_per_hit_best_fixed": 7.734982332155477,
+        "cost_per_hit_oracle_order": 6.975265017667844,
+        "cost_per_hit_perfect_ranking": 4.0,
+        "ranking_headroom": 1.9337455830388692
+      },
+      "dd2_3_hepg2_1": {
+        "costs": {
+          "compounds": 695,
+          "confirmed": 283,
+          "dd2_pass": 498,
+          "hepg2_pass": 391,
+          "cost_dd2": 3.0,
+          "cost_hepg2": 1.0,
+          "buy_both_always": 2780.0,
+          "dd2_first": 2583.0,
+          "hepg2_first": 1868.0,
+          "oracle_order": 1760.0
+        },
+        "dependence": {
+          "table": {
+            "dd2_pass_hepg2_pass": 283,
+            "dd2_pass_hepg2_fail": 215,
+            "dd2_fail_hepg2_pass": 108,
+            "dd2_fail_hepg2_fail": 89
+          },
+          "p_hepg2_given_dd2_pass": 0.5682730923694779,
+          "p_hepg2_given_dd2_fail": 0.5482233502538071,
+          "p_hepg2_marginal": 0.5625899280575539,
+          "odds_ratio": 1.0847114556416881,
+          "odds_ratio_ci95": [
+            0.7783266995266367,
+            1.5117031738932956
+          ],
+          "haldane_corrected": false
+        },
+        "best_fixed_route": "hepg2_first",
+        "best_fixed_cost": 1868.0,
+        "order_headroom": 0.057815845824411134,
+        "order_headroom_assays": 108.0,
+        "cost_per_hit_best_fixed": 6.6007067137809186,
+        "cost_per_hit_oracle_order": 6.219081272084805,
+        "cost_per_hit_perfect_ranking": 4.0,
+        "ranking_headroom": 1.6501766784452296
+      }
+    },
+    "potency_enrichment": {
+      "base_rate": 0.4071942446043165,
+      "levels": [
+        {
+          "fraction": 0.1,
+          "selected": 70,
+          "hits": 14,
+          "precision": 0.2,
+          "enrichment": 0.49116607773851595
+        },
+        {
+          "fraction": 0.25,
+          "selected": 174,
+          "hits": 68,
+          "precision": 0.39080459770114945,
+          "enrichment": 0.959749807075261
+        },
+        {
+          "fraction": 0.5,
+          "selected": 348,
+          "hits": 136,
+          "precision": 0.39080459770114945,
+          "enrichment": 0.959749807075261
+        }
+      ]
+    }
+  },
+  "all": {
+    "rows": 3473,
+    "scenarios": {
+      "dd2_1_hepg2_1": {
+        "costs": {
+          "compounds": 3473,
+          "confirmed": 1224,
+          "dd2_pass": 2364,
+          "hepg2_pass": 1757,
+          "cost_dd2": 1.0,
+          "cost_hepg2": 1.0,
+          "buy_both_always": 6946.0,
+          "dd2_first": 5837.0,
+          "hepg2_first": 5230.0,
+          "oracle_order": 4697.0
+        },
+        "dependence": {
+          "table": {
+            "dd2_pass_hepg2_pass": 1224,
+            "dd2_pass_hepg2_fail": 1140,
+            "dd2_fail_hepg2_pass": 533,
+            "dd2_fail_hepg2_fail": 576
+          },
+          "p_hepg2_given_dd2_pass": 0.5177664974619289,
+          "p_hepg2_given_dd2_fail": 0.4806131650135257,
+          "p_hepg2_marginal": 0.5059026778001727,
+          "odds_ratio": 1.16030413745433,
+          "odds_ratio_ci95": [
+            1.0059250403443494,
+            1.3383757610137308
+          ],
+          "haldane_corrected": false
+        },
+        "best_fixed_route": "hepg2_first",
+        "best_fixed_cost": 5230.0,
+        "order_headroom": 0.10191204588910134,
+        "order_headroom_assays": 533.0,
+        "cost_per_hit_best_fixed": 4.272875816993464,
+        "cost_per_hit_oracle_order": 3.837418300653595,
+        "cost_per_hit_perfect_ranking": 2.0,
+        "ranking_headroom": 2.136437908496732
+      },
+      "dd2_1_hepg2_3": {
+        "costs": {
+          "compounds": 3473,
+          "confirmed": 1224,
+          "dd2_pass": 2364,
+          "hepg2_pass": 1757,
+          "cost_dd2": 1.0,
+          "cost_hepg2": 3.0,
+          "buy_both_always": 13892.0,
+          "dd2_first": 10565.0,
+          "hepg2_first": 12176.0,
+          "oracle_order": 9425.0
+        },
+        "dependence": {
+          "table": {
+            "dd2_pass_hepg2_pass": 1224,
+            "dd2_pass_hepg2_fail": 1140,
+            "dd2_fail_hepg2_pass": 533,
+            "dd2_fail_hepg2_fail": 576
+          },
+          "p_hepg2_given_dd2_pass": 0.5177664974619289,
+          "p_hepg2_given_dd2_fail": 0.4806131650135257,
+          "p_hepg2_marginal": 0.5059026778001727,
+          "odds_ratio": 1.16030413745433,
+          "odds_ratio_ci95": [
+            1.0059250403443494,
+            1.3383757610137308
+          ],
+          "haldane_corrected": false
+        },
+        "best_fixed_route": "dd2_first",
+        "best_fixed_cost": 10565.0,
+        "order_headroom": 0.10790345480359678,
+        "order_headroom_assays": 1140.0,
+        "cost_per_hit_best_fixed": 8.631535947712418,
+        "cost_per_hit_oracle_order": 7.70016339869281,
+        "cost_per_hit_perfect_ranking": 4.0,
+        "ranking_headroom": 2.1578839869281046
+      },
+      "dd2_3_hepg2_1": {
+        "costs": {
+          "compounds": 3473,
+          "confirmed": 1224,
+          "dd2_pass": 2364,
+          "hepg2_pass": 1757,
+          "cost_dd2": 3.0,
+          "cost_hepg2": 1.0,
+          "buy_both_always": 13892.0,
+          "dd2_first": 12783.0,
+          "hepg2_first": 8744.0,
+          "oracle_order": 8211.0
+        },
+        "dependence": {
+          "table": {
+            "dd2_pass_hepg2_pass": 1224,
+            "dd2_pass_hepg2_fail": 1140,
+            "dd2_fail_hepg2_pass": 533,
+            "dd2_fail_hepg2_fail": 576
+          },
+          "p_hepg2_given_dd2_pass": 0.5177664974619289,
+          "p_hepg2_given_dd2_fail": 0.4806131650135257,
+          "p_hepg2_marginal": 0.5059026778001727,
+          "odds_ratio": 1.16030413745433,
+          "odds_ratio_ci95": [
+            1.0059250403443494,
+            1.3383757610137308
+          ],
+          "haldane_corrected": false
+        },
+        "best_fixed_route": "hepg2_first",
+        "best_fixed_cost": 8744.0,
+        "order_headroom": 0.06095608417200366,
+        "order_headroom_assays": 533.0,
+        "cost_per_hit_best_fixed": 7.143790849673203,
+        "cost_per_hit_oracle_order": 6.708333333333333,
+        "cost_per_hit_perfect_ranking": 4.0,
+        "ranking_headroom": 1.7859477124183007
+      }
+    },
+    "potency_enrichment": {
+      "base_rate": 0.35243305499568095,
+      "levels": [
+        {
+          "fraction": 0.1,
+          "selected": 348,
+          "hits": 57,
+          "precision": 0.16379310344827586,
+          "enrichment": 0.46474954924498535
+        },
+        {
+          "fraction": 0.25,
+          "selected": 869,
+          "hits": 275,
+          "precision": 0.31645569620253167,
+          "enrichment": 0.8979171837511377
+        },
+        {
+          "fraction": 0.5,
+          "selected": 1737,
+          "hits": 576,
+          "precision": 0.3316062176165803,
+          "enrichment": 0.9409055504758035
+        }
+      ]
+    }
+  }
+}

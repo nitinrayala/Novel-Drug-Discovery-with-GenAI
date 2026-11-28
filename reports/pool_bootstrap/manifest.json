@@ -1,0 +1,12 @@
+{
+  "pool_size": 695,
+  "scaffolds": 400,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "approximation": "trajectories held fixed"
+}

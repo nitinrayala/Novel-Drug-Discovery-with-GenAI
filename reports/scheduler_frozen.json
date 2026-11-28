@@ -1,0 +1,170 @@
+{
+  "scheduler_sha256": "d076229f90d18708a05289e59de310c4e9efa47ad276f204e68a359c27c84442",
+  "protocol_sha256": "34001dc4e4df3b4a0849cccdcea2aaf17d81d5003e3fc1b185473dbf4b39db81",
+  "development_summary_sha256": "165cc7d02d5e758923f236994f8ef94ceec04ca8a80623a0e7b45dbb0ccf6da7",
+  "runs": [
+    [
+      {
+        "name": "full",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "full",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "rf"
+    ],
+    [
+      {
+        "name": "full",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "logistic"
+    ],
+    [
+      {
+        "name": "full_no_explore",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.0,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "full_no_retrain",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": false,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "full_dd2_first",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "dd2",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "full_hepg2_first",
+        "mode": "adaptive",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "hepg2",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "complete_only",
+        "mode": "adaptive",
+        "learn": "complete_only",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "compound_only_10",
+        "mode": "compound_only",
+        "learn": "partial",
+        "exploration": 0.1,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "compound_only_0",
+        "mode": "compound_only",
+        "learn": "partial",
+        "exploration": 0.0,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 0.0
+      },
+      "neural"
+    ],
+    [
+      {
+        "name": "uncertainty_ucb",
+        "mode": "compound_only",
+        "learn": "partial",
+        "exploration": 0.0,
+        "retrain": true,
+        "first_assay": "",
+        "kappa": 1.0
+      },
+      "neural"
+    ]
+  ],
+  "core": [
+    "full_dd2_first|neural",
+    "full_hepg2_first|neural",
+    "full_no_explore|neural",
+    "full_no_retrain|neural",
+    "full|neural"
+  ],
+  "primary_thresholds": {
+    "dd2": 80.0,
+    "hepg2": 20.0,
+    "potency": 6.3
+  },
+  "batch": 32,
+  "budgets": [
+    100,
+    200,
+    400,
+    600,
+    800,
+    1000,
+    1200,
+    1390
+  ],
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "frozen_at_utc": "2026-11-28T09:06:46.790176+00:00"
+}
