@@ -1,0 +1,8 @@
+{
+  "rows": 13129,
+  "pool": 11969,
+  "pool_eligible": 2778,
+  "candidate": 695,
+  "descriptors_kept": 207,
+  "excluded_for_candidate_scaffold_overlap": 465
+}

@@ -70,6 +70,21 @@ Use `--manifest artifacts/full_dataset/model_manifest.json` with
 uncalibrated. The earlier held-out candidates are included in this fit, so use
 separately trained models for replay and independent evaluation.
 
+## v2: improved predictor (see PROTOCOL_V2.md)
+
+Held-out Dd2 AUC 0.735 -> 0.826, HepG2 AUC 0.767 -> 0.853, joint Brier 0.589 -> 0.486
+(full tables, CV ladder and paired bootstrap in `reports/v2/V2_RESULTS.md` / `.pdf`).
+Reproduce after `tcams.data` (about 2-3 hours on CPU):
+
+```powershell
+.venv/Scripts/python -m tcams.v2 features   # pool, count fingerprints, descriptors
+.venv/Scripts/python -m tcams.v2 search     # CV hyperparameter search, then freezes choices
+.venv/Scripts/python -m tcams.v2 ladder     # CV ablation ladder, ensemble temperature
+.venv/Scripts/python -m tcams.v2 final      # one-time candidate scoring
+.venv/Scripts/python -m tcams.v2_report     # figures, markdown, PDF
+.venv/Scripts/python -m pytest -q tests/test_v2.py
+```
+
 ## Replay, scheduler and analysis stages
 
 These follow the prediction stage. The plan and current status are in

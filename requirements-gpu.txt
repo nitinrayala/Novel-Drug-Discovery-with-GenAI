@@ -1,0 +1,9 @@
+# GPU build of the one dependency that differs from requirements-lock.txt.
+# requirements-lock.txt pins the CPU build (torch==2.14.0+cpu), which is what the frozen v1 results used.
+# Install this AFTER requirements-lock.txt to train networks on an NVIDIA GPU:
+#   .venv/Scripts/python -m pip install -r requirements-gpu.txt
+# Tested: RTX 3070 Laptop (8 GB), driver 596.21, CUDA 13.0 build.
+--index-url https://download.pytorch.org/whl/cu130
+--retries 10
+--timeout 120
+torch==2.14.0+cu130
